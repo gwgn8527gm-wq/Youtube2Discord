@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>YouTube2Discord Settings</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/options.css">
+  </head>
+  <body>
+    <main>
+      <h1 class="underline red">YouTube2Discord</h1>
+      <p>Enter the bridge token and local websocket IP</p>
+      <p>Bridge token and local address can be found in the <code>.env</code> file.</p>
+      <form id="options">
+        <label for="serverUrl">Local bridge URL</label>
+        <input id="serverUrl" type="url" required autocomplete="off" placeholder="ws://127.0.0.1:8765">
+        <label for="token">Bridge token</label>
+        <input id="token" type="password" required autocomplete="off">
+        <button type="submit">Save and Reconnect</button>
+      </form>
+      <p id="status" role="status"></p>
+    </main>
+    <script src="options.js"></script>
+  </body>
+</html>

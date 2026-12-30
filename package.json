@@ -1,0 +1,19 @@
+{
+  "name": "youtube-discord-presence",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Show the current YouTube video and its thumbnail in Discord Rich Presence.",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env app.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22.9.0"
+  },
+  "dependencies": {
+    "@xhayper/discord-rpc": "^1.5.1",
+    "ws": "^8.18.3"
+  }
+}
